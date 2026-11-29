@@ -2,7 +2,8 @@
 
 Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: clínica-escola, evento acadêmico, campeonato esportivo, dados públicos da minha cidade.
 
-- 🔭 Hoje trabalho com **React + TypeScript**, sites com JavaScript puro e **Python** para coleta e tratamento de dados
+- 📱 Desenvolvo apps mobile com **React Native (Expo) + Supabase**
+- 🔭 Também trabalho com **React + TypeScript**, sites com JavaScript puro e **Python** para coleta e tratamento de dados
 - 💻 Busco oportunidades em **desenvolvimento de software**: web, mobile e sistemas
 - 🏫 Já atuei como técnico em informática na Secretaria de Educação de Coelho Neto (MA)
 - 🎵 Também já fui professor de música
@@ -14,15 +15,23 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
 
 ## 🚀 Projetos em destaque
+
+### [Foca — app de estudos](https://github.com/santosmiqueias/foca-app) · [testar no navegador](https://santosmiqueias.github.io/foca-app/)
+App mobile (Android e iPhone) para estudantes organizarem provas, trabalhos e tarefas. Cria tarefas a partir de uma frase ("prova de cálculo sexta às 14h"), agenda lembretes, monta um plano de revisão antes das provas e tem modo foco (Pomodoro). Funciona offline com fila de sincronização, tem login com Google ou código por e-mail, turmas compartilhadas e segurança por usuário no banco (RLS). Testes automatizados e CI no GitHub Actions.
+`React Native` `Expo` `TypeScript` `Supabase` `Jest` `GitHub Actions`
 
 ### [Obras Federais em Teresina](https://github.com/santosmiqueias/obras-teresina) · [ver painel](https://santosmiqueias.github.io/obras-teresina/)
 Painel que coleta e organiza dados públicos das obras com recursos federais em Teresina: situação, execução física, valores pagos e repasses dos convênios. Mostra destaques automáticos (obras paralisadas ou com prazo vencido), gráficos, mapa e uma página para cada obra. Atualiza sozinho toda segunda-feira com GitHub Actions, valida os dados antes de publicar e abre uma issue se algo falhar.
@@ -39,6 +48,10 @@ Sistema para clínica-escola de odontologia. Acompanha cada paciente do check-in
 ### [Torneio de Vôlei 2026 — UNINASSAU](https://github.com/santosmiqueias/tornei-volei-uninassau) · [ver online](https://santosmiqueias.github.io/tornei-volei-uninassau/)
 Site do campeonato de vôlei da Semana Acadêmica. Cobre o fluxo do atleta em uma página: inscrição com validação de CPF e QR Code, check-in por sessão, retirada de kit com comprovante em PDF e certificado liberado com 75% de frequência. Tem painel com exportação para CSV e é acessível por teclado e leitor de tela.
 `HTML` `CSS` `JavaScript` `jsPDF` `QR Code`
+
+### [Prontidão PM-PI](https://github.com/santosmiqueias/prontidao-pmpi) · [ver online](https://santosmiqueias.github.io/prontidao-pmpi/)
+Sistema de estudo para o concurso de Soldado da PM-PI: 58 mini-aulas em vídeo, mapas mentais, 348 questões comentadas no estilo da banca, revisão rápida, simulado no formato da prova e registro de progresso. Os vídeos, a narração e a página são gerados por scripts em Python.
+`Python` `ffmpeg` `edge-tts` `HTML` `JavaScript`
 
 ### [StudyTask](https://github.com/santosmiqueias/studytask-trabalho-final) · [ver online](https://santosmiqueias.github.io/studytask-trabalho-final/)
 Gerenciador de tarefas acadêmicas: prazos, progresso, tema claro/escuro e próximos feriados pela BrasilAPI. 12 componentes, 5 páginas, hooks próprios e deploy automático com GitHub Actions.
