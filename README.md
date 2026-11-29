@@ -2,8 +2,7 @@
 
 Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: clínica-escola, evento acadêmico, campeonato esportivo, dados públicos da minha cidade.
 
-- 📱 Desenvolvo apps mobile com **React Native (Expo) + Supabase**
-- 🔭 Também trabalho com **React + TypeScript**, sites com JavaScript puro e **Python** para coleta e tratamento de dados
+- 🔭 Desenvolvo para **web, mobile e dados**: React, React Native, TypeScript, JavaScript, Python e Supabase
 - 💻 Busco oportunidades em **desenvolvimento de software**: web, mobile e sistemas
 - 🏫 Já atuei como técnico em informática na Secretaria de Educação de Coelho Neto (MA)
 - 🎵 Também já fui professor de música
