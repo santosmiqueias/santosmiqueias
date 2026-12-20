@@ -3,11 +3,14 @@
 Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: clínica-escola, evento acadêmico, campeonato esportivo, dados públicos do meu estado.
 
 - 🔭 Desenvolvo para **web, mobile e dados**: React, React Native, TypeScript, JavaScript, Python e Supabase
+- 🚀 Sistemas feitos para demandas reais: evento acadêmico, clínica-escola, campeonato universitário e transparência de dados públicos
 - 💻 Busco oportunidades em **desenvolvimento de software**: web, mobile e sistemas
 - 🏫 Já atuei como técnico em informática na Secretaria de Educação de Coelho Neto (MA)
 - 🎵 Também já fui professor de música
 
 ## 🛠️ Tecnologias
+
+**Front-end e mobile**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -16,41 +19,50 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
+
+**Back-end, dados e nuvem**
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+**Qualidade e automação**
+
 ![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
 
 ## 🚀 Projetos em destaque
 
 ### [Foca — app de estudos](https://github.com/santosmiqueias/foca-app) · [testar no navegador](https://santosmiqueias.github.io/foca-app/)
-App mobile (Android e iPhone) para estudantes organizarem provas, trabalhos e tarefas. Cria tarefas a partir de uma frase ("prova de cálculo sexta às 14h"), agenda lembretes, monta um plano de revisão antes das provas e tem modo foco (Pomodoro). Funciona offline com fila de sincronização, tem login com Google ou código por e-mail, turmas compartilhadas e segurança por usuário no banco (RLS). Testes automatizados e CI no GitHub Actions.
-`React Native` `Expo` `TypeScript` `Supabase` `Jest` `GitHub Actions`
+App mobile (Android e iPhone) para estudantes organizarem provas, trabalhos e tarefas. Cria tarefas a partir de uma frase ("prova de cálculo sexta às 14h"), agenda lembretes, monta um plano de revisão antes das provas (D-7, D-4, D-2 e D-1) e tem modo foco (Pomodoro). Funciona offline com fila de sincronização, tem login com Google ou código por e-mail, turmas com prazos compartilhados, exportação de dados (LGPD) e segurança por usuário no banco (RLS). Testes automatizados, teste de ponta a ponta e CI no GitHub Actions.
+`React Native` `Expo` `TypeScript` `Supabase` `PostgreSQL` `Jest` `GitHub Actions`
 
 ### [Obras Federais no Piauí](https://github.com/santosmiqueias/obras-teresina) · [ver painel](https://santosmiqueias.github.io/obras-teresina/)
-Painel que coleta e organiza dados públicos das obras com recursos federais nos 224 municípios do Piauí (começou por Teresina): situação, execução física, valores pagos e repasses dos convênios. Mostra destaques automáticos (obras paralisadas ou com prazo vencido), gráficos, mapa e uma página para cada obra. Atualiza sozinho toda segunda-feira com GitHub Actions, valida os dados antes de publicar e abre uma issue se algo falhar.
+Painel de transparência que coleta e organiza os dados públicos das obras com recursos federais nos **224 municípios do Piauí** (começou por Teresina). Tem mapa do estado colorido por município, ranking com exportação em CSV, uma página para cada cidade e para cada obra, "o que mudou na semana" e a comparação entre execução física e dinheiro pago. Atualiza sozinho toda segunda-feira com GitHub Actions, valida os dados antes de publicar e abre uma issue se algo falhar.
 `Python` `pytest` `GitHub Actions` `JavaScript` `Leaflet` `API Obrasgov.br` `Portal da Transparência`
 
 ### [S.G.J.A — Jornada Acadêmica UNINASSAU](https://github.com/santosmiqueias/sgja-jornada-academica) · [ver online](https://santosmiqueias.github.io/sgja-jornada-academica/)
-Site oficial da VI Jornada Acadêmica da UNINASSAU Teresina. Junta **inscrição, submissão de trabalhos, check-in por QR Code e certificado** num sistema só, no lugar de Google Forms e listas de papel. Tem painel da organização, validação de certificado e testes automatizados das regras de negócio.
+Site oficial da VI Jornada Acadêmica da UNINASSAU Teresina (9 e 10 de dezembro de 2026). Junta **inscrição, submissão de trabalhos, check-in por QR Code e certificado** num sistema só, no lugar de Google Forms e listas de papel. Tem login com Google, painel da organização, validação pública de certificado, auditoria de segurança e testes automatizados das regras de negócio.
 `HTML` `CSS` `JavaScript` `Bootstrap 5` `Node (testes)`
 
 ### [CORA — Controle Odontológico de Registros e Atendimentos](https://github.com/santosmiqueias/cora) · [ver online](https://santosmiqueias.github.io/cora/)
-Sistema para clínica-escola de odontologia. Acompanha cada paciente do check-in na recepção até a alta, com equipe do atendimento, procedimentos (notação FDI), tempo de espera ao vivo, perfis de acesso e métricas para professores.
-`HTML` `CSS` `JavaScript`
-
-### [Torneio de Vôlei 2026 — UNINASSAU](https://github.com/santosmiqueias/tornei-volei-uninassau) · [ver online](https://santosmiqueias.github.io/tornei-volei-uninassau/)
-Site do campeonato de vôlei da Semana Acadêmica. Cobre o fluxo do atleta em uma página: inscrição com validação de CPF e QR Code, check-in por sessão, retirada de kit com comprovante em PDF e certificado liberado com 75% de frequência. Tem painel com exportação para CSV e é acessível por teclado e leitor de tela.
-`HTML` `CSS` `JavaScript` `jsPDF` `QR Code`
+Sistema para clínica-escola de odontologia. Acompanha cada paciente do check-in na recepção até a alta, com equipe do atendimento, procedimentos (notação FDI), tempo de espera ao vivo e métricas para professores. Login e perfis de acesso com as regras aplicadas no servidor (Supabase), não só nas telas.
+`HTML` `CSS` `JavaScript` `Supabase` `PostgreSQL`
 
 ### Vitrine AR — produtos em tamanho real pela câmera · [testar no celular](https://ar-vitrine-omega.vercel.app)
 Vitrine em realidade aumentada: o cliente abre o link ou lê o QR code, toca em "Ver no meu espaço" e o produto aparece na sala ou na mesa dele em escala 1:1, sem instalar app. Funciona com WebXR / Scene Viewer no Android e Quick Look no iPhone, tem itens de parede, variações de tecido e cor, e modelos 3D comprimidos com Draco para carregar rápido no 4G.
 `JavaScript` `WebXR` `model-viewer` `glTF` `Draco` `Vercel`
+
+### [Torneio de Vôlei 2026 — UNINASSAU](https://github.com/santosmiqueias/tornei-volei-uninassau) · [ver online](https://santosmiqueias.github.io/tornei-volei-uninassau/)
+Site do campeonato de vôlei da Semana Acadêmica. Cobre o fluxo do atleta em uma página: inscrição com validação de CPF e QR Code, check-in por sessão, retirada de kit com comprovante em PDF e certificado liberado com 75% de frequência. Tem painel com exportação para CSV e é acessível por teclado e leitor de tela.
+`HTML` `CSS` `JavaScript` `jsPDF` `QR Code`
 
 ### [StudyTask](https://github.com/santosmiqueias/studytask-trabalho-final) · [ver online](https://santosmiqueias.github.io/studytask-trabalho-final/)
 Gerenciador de tarefas acadêmicas: prazos, progresso, tema claro/escuro e próximos feriados pela BrasilAPI. 12 componentes, 5 páginas, hooks próprios e deploy automático com GitHub Actions.
