@@ -48,9 +48,9 @@ Sistema para clínica-escola de odontologia. Acompanha cada paciente do check-in
 Site do campeonato de vôlei da Semana Acadêmica. Cobre o fluxo do atleta em uma página: inscrição com validação de CPF e QR Code, check-in por sessão, retirada de kit com comprovante em PDF e certificado liberado com 75% de frequência. Tem painel com exportação para CSV e é acessível por teclado e leitor de tela.
 `HTML` `CSS` `JavaScript` `jsPDF` `QR Code`
 
-### [Prontidão PM-PI](https://github.com/santosmiqueias/prontidao-pmpi) · [ver online](https://santosmiqueias.github.io/prontidao-pmpi/)
-Sistema de estudo para o concurso de Soldado da PM-PI: 58 mini-aulas em vídeo, mapas mentais, 348 questões comentadas no estilo da banca, revisão rápida, simulado no formato da prova e registro de progresso. Os vídeos, a narração e a página são gerados por scripts em Python.
-`Python` `ffmpeg` `edge-tts` `HTML` `JavaScript`
+### Vitrine AR — produtos em tamanho real pela câmera · [testar no celular](https://ar-vitrine-omega.vercel.app)
+Vitrine em realidade aumentada: o cliente abre o link ou lê o QR code, toca em "Ver no meu espaço" e o produto aparece na sala ou na mesa dele em escala 1:1, sem instalar app. Funciona com WebXR / Scene Viewer no Android e Quick Look no iPhone, tem itens de parede, variações de tecido e cor, e modelos 3D comprimidos com Draco para carregar rápido no 4G.
+`JavaScript` `WebXR` `model-viewer` `glTF` `Draco` `Vercel`
 
 ### [StudyTask](https://github.com/santosmiqueias/studytask-trabalho-final) · [ver online](https://santosmiqueias.github.io/studytask-trabalho-final/)
 Gerenciador de tarefas acadêmicas: prazos, progresso, tema claro/escuro e próximos feriados pela BrasilAPI. 12 componentes, 5 páginas, hooks próprios e deploy automático com GitHub Actions.
