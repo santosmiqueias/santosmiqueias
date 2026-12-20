@@ -1,6 +1,6 @@
 # Olá, eu sou o Miqueias 👋
 
-Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: clínica-escola, evento acadêmico, campeonato esportivo, dados públicos da minha cidade.
+Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: clínica-escola, evento acadêmico, campeonato esportivo, dados públicos do meu estado.
 
 - 🔭 Desenvolvo para **web, mobile e dados**: React, React Native, TypeScript, JavaScript, Python e Supabase
 - 💻 Busco oportunidades em **desenvolvimento de software**: web, mobile e sistemas
@@ -32,8 +32,8 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 App mobile (Android e iPhone) para estudantes organizarem provas, trabalhos e tarefas. Cria tarefas a partir de uma frase ("prova de cálculo sexta às 14h"), agenda lembretes, monta um plano de revisão antes das provas e tem modo foco (Pomodoro). Funciona offline com fila de sincronização, tem login com Google ou código por e-mail, turmas compartilhadas e segurança por usuário no banco (RLS). Testes automatizados e CI no GitHub Actions.
 `React Native` `Expo` `TypeScript` `Supabase` `Jest` `GitHub Actions`
 
-### [Obras Federais em Teresina](https://github.com/santosmiqueias/obras-teresina) · [ver painel](https://santosmiqueias.github.io/obras-teresina/)
-Painel que coleta e organiza dados públicos das obras com recursos federais em Teresina: situação, execução física, valores pagos e repasses dos convênios. Mostra destaques automáticos (obras paralisadas ou com prazo vencido), gráficos, mapa e uma página para cada obra. Atualiza sozinho toda segunda-feira com GitHub Actions, valida os dados antes de publicar e abre uma issue se algo falhar.
+### [Obras Federais no Piauí](https://github.com/santosmiqueias/obras-teresina) · [ver painel](https://santosmiqueias.github.io/obras-teresina/)
+Painel que coleta e organiza dados públicos das obras com recursos federais nos 224 municípios do Piauí (começou por Teresina): situação, execução física, valores pagos e repasses dos convênios. Mostra destaques automáticos (obras paralisadas ou com prazo vencido), gráficos, mapa e uma página para cada obra. Atualiza sozinho toda segunda-feira com GitHub Actions, valida os dados antes de publicar e abre uma issue se algo falhar.
 `Python` `pytest` `GitHub Actions` `JavaScript` `Leaflet` `API Obrasgov.br` `Portal da Transparência`
 
 ### [S.G.J.A — Jornada Acadêmica UNINASSAU](https://github.com/santosmiqueias/sgja-jornada-academica) · [ver online](https://santosmiqueias.github.io/sgja-jornada-academica/)
