@@ -1,9 +1,9 @@
 # Olá, eu sou o Miqueias 👋
 
-Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: clínica-escola, evento acadêmico, campeonato esportivo, dados públicos do meu estado.
+Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: evento acadêmico, campeonato esportivo, dados públicos do meu estado.
 
 - 🔭 Desenvolvo para **web, mobile e dados**: React, React Native, TypeScript, JavaScript, Python e Supabase
-- 🚀 Sistemas feitos para demandas reais: evento acadêmico, clínica-escola, campeonato universitário e transparência de dados públicos
+- 🚀 Sistemas feitos para demandas reais: evento acadêmico, campeonato universitário e transparência de dados públicos
 - 💻 Busco oportunidades em **desenvolvimento de software**: web, mobile e sistemas
 - 🏫 Já atuei como técnico em informática na Secretaria de Educação de Coelho Neto (MA)
 - 🎵 Também já fui professor de música
