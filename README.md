@@ -67,10 +67,6 @@ Painel de transparência que coleta e organiza os dados públicos das obras com 
 Site oficial da VI Jornada Acadêmica da UNINASSAU Teresina (9 e 10 de dezembro de 2026). Junta **inscrição, submissão de trabalhos, check-in por QR Code e certificado** num sistema só, no lugar de Google Forms e listas de papel. Tem login com Google, painel da organização, validação pública de certificado, auditoria de segurança e testes automatizados das regras de negócio.
 `HTML` `CSS` `JavaScript` `Bootstrap 5` `Node (testes)`
 
-### [CORA — Controle Odontológico de Registros e Atendimentos](https://github.com/santosmiqueias/cora) · [ver online](https://santosmiqueias.github.io/cora/)
-Sistema para clínica-escola de odontologia. Acompanha cada paciente do check-in na recepção até a alta, com equipe do atendimento, procedimentos (notação FDI), tempo de espera ao vivo e métricas para professores. Login e perfis de acesso com as regras aplicadas no servidor (Supabase), não só nas telas.
-`HTML` `CSS` `JavaScript` `Supabase` `PostgreSQL`
-
 ### [Torneio de Vôlei 2026 — UNINASSAU](https://github.com/santosmiqueias/tornei-volei-uninassau) · [ver online](https://santosmiqueias.github.io/tornei-volei-uninassau/)
 Site do campeonato de vôlei da Semana Acadêmica. Cobre o fluxo do atleta em uma página: inscrição com validação de CPF e QR Code, check-in por sessão, retirada de kit com comprovante em PDF e certificado liberado com 75% de frequência. Tem painel com exportação para CSV e é acessível por teclado e leitor de tela.
 `HTML` `CSS` `JavaScript` `jsPDF` `QR Code`
