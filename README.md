@@ -31,6 +31,7 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 **Qualidade e automação**
@@ -49,6 +50,10 @@ Dashboard financeiro pessoal em Node.js: receitas e despesas por categoria, list
 ### [Sistema de login](https://github.com/santosmiqueias/sistema-login)
 Autenticação completa feita do zero: cadastro, login, sessões guardadas no banco, logout que invalida a sessão no servidor e recuperação de senha por e-mail com link de uso único. As senhas são guardadas com hash scrypt. Tem proteção contra CSRF, XSS e SQL Injection, limite de tentativas de login e cabeçalhos de segurança com Helmet. 12 testes de integração rodam no GitHub Actions.
 `Node.js` `Express` `SQLite` `EJS` `Nodemailer` `Helmet` `node:test`
+
+### [Clima por CEP](https://github.com/santosmiqueias/clima-cep)
+App em Python que recebe um CEP e mostra a previsão do tempo dos próximos 7 dias. Encadeia três APIs públicas (BrasilAPI, geocoding e previsão da Open-Meteo) e filtra a cidade pelo estado certo, porque existe Teresina no Piauí e Teresina de Goiás. Mostra o dia em destaque e um gráfico de máxima, mínima e chance de chuva. Cada falha tem a sua mensagem: CEP inválido, CEP inexistente ou API fora do ar, e o endereço continua na tela se só a previsão falhar. Tem cache com prazos diferentes para cada dado: 1 dia para o CEP, 7 dias para as coordenadas e 30 minutos para a previsão. São 29 testes com pytest e mocks, que rodam sem internet no GitHub Actions e cobrem os erros, a proteção contra XSS e a expiração do cache.
+`Python` `Flask` `requests` `Chart.js` `pytest` `GitHub Actions`
 
 ### [Foca — app de estudos](https://github.com/santosmiqueias/foca-app) · [testar no navegador](https://santosmiqueias.github.io/foca-app/)
 App mobile (Android e iPhone) para estudantes organizarem provas, trabalhos e tarefas. Cria tarefas a partir de uma frase ("prova de cálculo sexta às 14h"), agenda lembretes, monta um plano de revisão antes das provas (D-7, D-4, D-2 e D-1) e tem modo foco (Pomodoro). Funciona offline com fila de sincronização, tem login com Google ou código por e-mail, turmas com prazos compartilhados, exportação de dados (LGPD) e segurança por usuário no banco (RLS). Testes automatizados, teste de ponta a ponta e CI no GitHub Actions.
