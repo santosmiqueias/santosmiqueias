@@ -28,6 +28,8 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
@@ -39,6 +41,14 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## 🚀 Projetos em destaque
+
+### [Finanças: dashboard financeiro](https://github.com/santosmiqueias/financas)
+Dashboard financeiro pessoal em Node.js: receitas e despesas por categoria, lista por mês, cards com o resumo do mês e gráficos de despesas por categoria e dos últimos 6 meses. Os valores ficam guardados em centavos inteiros, os relatórios usam `SUM`, `GROUP BY` e `COALESCE` direto no SQLite, e toda consulta filtra pelo usuário, o que impede o acesso a dados de outra pessoa (IDOR). A proteção contra IDOR foi comprovada com teste de mutação. Tem 31 testes automatizados, de unidade e de integração, rodando no GitHub Actions.
+`Node.js` `Express` `SQLite` `Chart.js` `EJS` `node:test` `GitHub Actions`
+
+### [Sistema de login](https://github.com/santosmiqueias/sistema-login)
+Autenticação completa feita do zero: cadastro, login, sessões guardadas no banco, logout que invalida a sessão no servidor e recuperação de senha por e-mail com link de uso único. As senhas são guardadas com hash scrypt. Tem proteção contra CSRF, XSS e SQL Injection, limite de tentativas de login e cabeçalhos de segurança com Helmet. 12 testes de integração rodam no GitHub Actions.
+`Node.js` `Express` `SQLite` `EJS` `Nodemailer` `Helmet` `node:test`
 
 ### [Foca — app de estudos](https://github.com/santosmiqueias/foca-app) · [testar no navegador](https://santosmiqueias.github.io/foca-app/)
 App mobile (Android e iPhone) para estudantes organizarem provas, trabalhos e tarefas. Cria tarefas a partir de uma frase ("prova de cálculo sexta às 14h"), agenda lembretes, monta um plano de revisão antes das provas (D-7, D-4, D-2 e D-1) e tem modo foco (Pomodoro). Funciona offline com fila de sincronização, tem login com Google ou código por e-mail, turmas com prazos compartilhados, exportação de dados (LGPD) e segurança por usuário no banco (RLS). Testes automatizados, teste de ponta a ponta e CI no GitHub Actions.
