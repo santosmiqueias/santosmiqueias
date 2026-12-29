@@ -2,7 +2,7 @@
 
 Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e estudo **Análise e Desenvolvimento de Sistemas na UNINASSAU**. Gosto de construir sistemas que resolvem problemas reais de quem está do meu lado: evento acadêmico, campeonato esportivo, dados públicos do meu estado.
 
-- 🔭 Desenvolvo para **web, mobile e dados**: React, React Native, TypeScript, JavaScript, Python e Supabase
+- 🔭 Desenvolvo para **web, mobile e dados**: React, React Native, TypeScript, JavaScript, Python (Flask e FastAPI) e Supabase
 - 🚀 Sistemas feitos para demandas reais: evento acadêmico, campeonato universitário e transparência de dados públicos
 - 💻 Busco oportunidades em **desenvolvimento de software**: web, mobile e sistemas
 - 🏫 Já atuei como técnico em informática na Secretaria de Educação de Coelho Neto (MA)
@@ -32,6 +32,11 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 **Qualidade e automação**
@@ -42,6 +47,10 @@ Desenvolvedor de Teresina, Piauí. Sou **Técnico em Informática pelo IFMA** e 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## 🚀 Projetos em destaque
+
+### [Análise de Crédito](https://github.com/santosmiqueias/analise-credito)
+API em Python que simula a análise de um pedido de crédito: valida o CPF, calcula a parcela pela Tabela Price, consulta o histórico do cliente num birô fictício e decide se o crédito é aprovado, reprovado ou fica em análise. As análises ficam no PostgreSQL, o Redis guarda o cache do birô e limita os pedidos por IP, e cada análise vira um evento no Kafka, lido por um serviço notificador separado. O sistema inteiro (API, notificador, PostgreSQL, Redis e Kafka) sobe com um único `docker compose up`, com healthchecks e volume para os dados. São 61 testes com pytest que rodam sem Docker no GitHub Actions, usando SQLite em memória, fakeredis e um publicador de teste no lugar do Kafka.
+`Python` `FastAPI` `Pydantic` `PostgreSQL` `SQLAlchemy` `Redis` `Kafka` `Docker` `pytest` `GitHub Actions`
 
 ### [Finanças: dashboard financeiro](https://github.com/santosmiqueias/financas)
 Dashboard financeiro pessoal em Node.js: receitas e despesas por categoria, lista por mês, cards com o resumo do mês e gráficos de despesas por categoria e dos últimos 6 meses. Os valores ficam guardados em centavos inteiros, os relatórios usam `SUM`, `GROUP BY` e `COALESCE` direto no SQLite, e toda consulta filtra pelo usuário, o que impede o acesso a dados de outra pessoa (IDOR). A proteção contra IDOR foi comprovada com teste de mutação. Tem 31 testes automatizados, de unidade e de integração, rodando no GitHub Actions.
